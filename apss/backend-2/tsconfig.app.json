@@ -1,0 +1,21 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "outDir": "dist",
+    //"rootDir": "src", <--Esto se elimina
+    "types": ["node"],
+    "tsBuildInfoFile": "dist/tsconfig.app.tsbuildinfo",
+    "experimentalDecorators": true,
+    "emitDecoratorMetadata": true,
+    "target": "es2021"
+  },
+  "include": ["src/**/*.ts"],
+  "exclude": [],
+  //--ojo--
+  "references": [
+    {
+      //Aquí se debe poner la dirección de la lib
+      "path": "../../libs/logger/tsconfig.lib.json"
+    }
+  ]
+}

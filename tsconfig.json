@@ -1,0 +1,16 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compileOnSave": false,
+  "files": [],
+  "references": [
+    {
+      "path": "./apss/backend-1"
+    },
+    {
+      "path": "./apss/backend-2"
+    },
+    {
+      "path": "./libs/logger"
+    }
+  ]
+}
